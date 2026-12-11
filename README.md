@@ -1,5 +1,5 @@
 # EE186 Final Project
-##Krishan Ghosh, Ruba Ahmed, Jad Bitar, Reece Landsperger
+## Krishan Ghosh, Ruba Ahmed, Jad Bitar, Reece Landsperger
 
 This repository consists of the Base and Handheld modules for our EE186 final project. 
 
